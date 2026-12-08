@@ -1,0 +1,49 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:paddingTop="12dp">
+    <!-- Main Illustration -->
+    <ImageView
+        android:id="@+id/imgIllustration"
+        android:layout_width="260dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        android:contentDescription="Onboarding Illustration" />
+
+
+    <!-- Heading -->
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="#231815"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:fontFamily="sans"
+        android:lineSpacingExtra="2dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/txtDescription"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:gravity="center"
+        android:layout_marginTop="12dp"
+        android:textColor="#8B684B"
+        android:textSize="12sp"
+        android:fontFamily="sans"
+        android:lineSpacingExtra="3dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp" />
+
+
+</LinearLayout>

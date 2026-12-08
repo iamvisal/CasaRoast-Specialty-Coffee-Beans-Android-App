@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="espresso_brown">#231815</color>
+    <color name="dark_brown">#3A2F2A</color>
+    <color name="crema_brown">#C88D51</color>
+    <color name="almond_cream">#FBF8F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="border_beige">#EFE7DE</color>
+    <color name="muted_brown">#8B684B</color>
 </resources>
