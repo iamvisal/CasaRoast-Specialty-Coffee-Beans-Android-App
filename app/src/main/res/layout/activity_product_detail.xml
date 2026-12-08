@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FBF8F5"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:id="@+id/detailRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Top Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="#FFFFFF"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:elevation="2dp">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/ic_search"
+                android:rotation="180"
+                android:padding="8dp"
+                android:background="@drawable/bg_auth_input"
+                android:contentDescription="Back"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Product Details"
+                android:textColor="#231815"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:fontFamily="sans-serif" />
+
+            <ImageView
+                android:id="@+id/btnFavoriteDetail"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_heart_circle"
+                android:clickable="true"
+                android:contentDescription="Favorite"
+                android:focusable="true"
+                android:padding="8dp"
+                android:src="@drawable/ic_heart_outline" />
+
+        </LinearLayout>
+
+        <!-- Content Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Large Product Image Card -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:background="@drawable/bg_product_card"
+                android:padding="16dp"
+                android:layout_marginBottom="20dp">
+
+                <ImageView
+                    android:id="@+id/imgProductDetail"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="Product Image" />
+
+            </RelativeLayout>
+
+            <!-- Name, Origin & Price -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/txtProductName"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Yirgacheffe Kochere"
+                    android:textColor="#231815"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtProductPrice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$14.50"
+                    android:textColor="#C88D51"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtProductOrigin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ethiopia • Light Roast"
+                android:textColor="#8B684B"
+                android:textSize="14sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Details Card (Altitude, Processing, Rating) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/bg_product_card"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ALTITUDE"
+                        android:textColor="#8B684B"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txtAltitude"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2,000 - 2,200m"
+                        android:textColor="#231815"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="32dp"
+                    android:background="#EFE7DE"
+                    android:layout_gravity="center" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="PROCESS"
+                        android:textColor="#8B684B"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txtProcess"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Washed"
+                        android:textColor="#231815"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="32dp"
+                    android:background="#EFE7DE"
+                    android:layout_gravity="center" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="RATING"
+                        android:textColor="#8B684B"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txtRatingDetail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="★ 4.9 (128)"
+                        android:textColor="#231815"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Tasting Notes -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tasting Notes"
+                android:textColor="#231815"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/txtTastingNotes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jasmine, Bergamot, Lemon Blossom"
+                android:textColor="#8B684B"
+                android:textSize="13sp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Grind Selector -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Grind Size"
+                android:textColor="#231815"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:overScrollMode="never"
+                android:scrollbars="none"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:id="@+id/layoutGrindChips"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView android:id="@+id/chipWhole" android:layout_width="wrap_content" android:layout_height="36dp" android:text="Whole Bean" android:textSize="13sp" android:textStyle="bold" android:textColor="#231815" android:background="@drawable/bg_chip_unselected" android:gravity="center" android:paddingStart="16dp" android:paddingEnd="16dp" android:layout_marginEnd="8dp" />
+                    <TextView android:id="@+id/chipEspresso" android:layout_width="wrap_content" android:layout_height="36dp" android:text="Espresso" android:textSize="13sp" android:textStyle="bold" android:textColor="#231815" android:background="@drawable/bg_chip_unselected" android:gravity="center" android:paddingStart="16dp" android:paddingEnd="16dp" android:layout_marginEnd="8dp" />
+                    <TextView android:id="@+id/chipMoka" android:layout_width="wrap_content" android:layout_height="36dp" android:text="Moka Pot" android:textSize="13sp" android:textStyle="bold" android:textColor="#231815" android:background="@drawable/bg_chip_unselected" android:gravity="center" android:paddingStart="16dp" android:paddingEnd="16dp" android:layout_marginEnd="8dp" />
+                    <TextView android:id="@+id/chipPour" android:layout_width="wrap_content" android:layout_height="36dp" android:text="Pour Over" android:textSize="13sp" android:textStyle="bold" android:textColor="#231815" android:background="@drawable/bg_chip_unselected" android:gravity="center" android:paddingStart="16dp" android:paddingEnd="16dp" android:layout_marginEnd="8dp" />
+                    <TextView android:id="@+id/chipFrench" android:layout_width="wrap_content" android:layout_height="36dp" android:text="French Press" android:textSize="13sp" android:textStyle="bold" android:textColor="#231815" android:background="@drawable/bg_chip_unselected" android:gravity="center" android:paddingStart="16dp" android:paddingEnd="16dp" android:layout_marginEnd="8dp" />
+                    <TextView android:id="@+id/chipAero" android:layout_width="wrap_content" android:layout_height="36dp" android:text="AeroPress" android:textSize="13sp" android:textStyle="bold" android:textColor="#231815" android:background="@drawable/bg_chip_unselected" android:gravity="center" android:paddingStart="16dp" android:paddingEnd="16dp" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Bag Weight Selector -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bag Weight"
+                android:textColor="#231815"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="24dp">
+
+                <TextView android:id="@+id/chip250g" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="250g" android:textSize="13sp" android:textStyle="bold" android:textColor="#231815" android:background="@drawable/bg_chip_unselected" android:gravity="center" android:layout_marginEnd="8dp" />
+                <TextView android:id="@+id/chip500g" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="500g" android:textSize="13sp" android:textStyle="bold" android:textColor="#231815" android:background="@drawable/bg_chip_unselected" android:gravity="center" android:layout_marginEnd="8dp" />
+                <TextView android:id="@+id/chip1kg" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="1kg" android:textSize="13sp" android:textStyle="bold" android:textColor="#231815" android:background="@drawable/bg_chip_unselected" android:gravity="center" />
+
+            </LinearLayout>
+
+            <!-- Quantity & Add to Cart Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Quantity Selector -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:background="@drawable/bg_auth_input"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:layout_marginEnd="16dp">
+
+                    <TextView
+                        android:id="@+id/btnMinus"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:text="-"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#231815"
+                        android:gravity="center"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                    <TextView
+                        android:id="@+id/txtQuantity"
+                        android:layout_width="36dp"
+                        android:layout_height="wrap_content"
+                        android:text="1"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#231815"
+                        android:gravity="center" />
+
+                    <TextView
+                        android:id="@+id/btnPlus"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:text="+"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#231815"
+                        android:gravity="center"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                </LinearLayout>
+
+                <!-- Add to Cart Button -->
+                <Button
+                    android:id="@+id/btnAddToCart"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_button_primary"
+                    app:backgroundTint="@null"
+                    android:text="Add to Cart"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:elevation="0dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

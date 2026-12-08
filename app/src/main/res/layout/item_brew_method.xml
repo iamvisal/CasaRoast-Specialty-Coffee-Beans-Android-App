@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cardBrewMethod"
+    android:layout_width="match_parent"
+    android:layout_height="76dp"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_chip_unselected"
+    android:padding="12dp"
+    android:layout_margin="6dp"
+    android:gravity="center_vertical"
+    android:elevation="1dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <ImageView
+        android:id="@+id/imgBrewIcon"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_brew_pour"
+        android:scaleType="fitCenter"
+        android:contentDescription="Method Icon" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+
+        <TextView
+            android:id="@+id/txtBrewName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pour Over"
+            android:textColor="#231815"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:singleLine="true" />
+
+        <TextView
+            android:id="@+id/txtBrewTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3–4 min"
+            android:textColor="#8B684B"
+            android:textSize="12sp"
+            android:layout_marginTop="2dp"
+            android:singleLine="true" />
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/imgCheck"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@drawable/ic_search"
+        android:contentDescription="Selected"
+        android:visibility="gone" />
+
+</LinearLayout>

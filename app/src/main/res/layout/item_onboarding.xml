@@ -3,7 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center_horizontal"
+    android:gravity="center"
     android:paddingTop="12dp">
     <!-- Main Illustration -->
     <ImageView
@@ -35,7 +35,8 @@
     <TextView
         android:id="@+id/txtDescription"
         android:layout_width="match_parent"
-        android:layout_height="65dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
         android:gravity="center"
         android:layout_marginTop="12dp"
         android:textColor="#8B684B"

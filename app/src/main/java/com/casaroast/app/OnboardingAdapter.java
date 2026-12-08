@@ -50,21 +50,26 @@ public class OnboardingAdapter
         holder.txtTitle.setText(titles[position]);
         holder.txtDescription.setText(descriptions[position]);
 
-        // Set illustration size
+        // Set illustration size responsively based on screen height
         ViewGroup.LayoutParams params =
                 holder.imgIllustration.getLayoutParams();
 
+        int screenHeightDp = (int) (holder.itemView.getResources().getDisplayMetrics().heightPixels
+                / holder.itemView.getResources().getDisplayMetrics().density);
+
+        int baseHeight = (position == 0 || position == 1) ? 220 : 250;
+        if (screenHeightDp < 650) {
+            baseHeight = (position == 0 || position == 1) ? 170 : 190;
+        } else if (screenHeightDp < 750) {
+            baseHeight = (position == 0 || position == 1) ? 195 : 220;
+        }
+
         if (position == 0 || position == 1) {
-
-            // Onboarding 1 and 2: Smaller images
-            params.width = dpToPx(holder.itemView, 230);
-            params.height = dpToPx(holder.itemView, 220);
-
+            params.width = dpToPx(holder.itemView, Math.min(230, (int) (baseHeight * 1.05)));
+            params.height = dpToPx(holder.itemView, baseHeight);
         } else {
-
-            // Onboarding 3: Larger image
             params.width = ViewGroup.LayoutParams.MATCH_PARENT;
-            params.height = dpToPx(holder.itemView, 250);
+            params.height = dpToPx(holder.itemView, baseHeight);
         }
 
         holder.imgIllustration.setLayoutParams(params);
